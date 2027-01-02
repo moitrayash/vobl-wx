@@ -1,7 +1,7 @@
 {
- "generatedAt": "2027-01-01T20:29:51.522Z",
+ "generatedAt": "2027-01-02T01:34:52.734Z",
  "station": "VOBL",
- "metar": "METAR VOBL 012000Z 07004KT 6000 NSC 17/11 Q1020 NOSIG",
+ "metar": "METAR VOBL 020130Z 10006KT 0200 R09R/0500 R09L/1500 FG BKN001 15/15 Q1021 NOSIG",
  "notams": [],
  "notamError": "Error: NOTAM HTTP 403"
 }
